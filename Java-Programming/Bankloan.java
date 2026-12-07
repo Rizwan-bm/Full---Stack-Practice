@@ -14,8 +14,8 @@ public class Bankloan {
             System.out.print("Enter Loan Amount: ");
             int loanAmount = scan.nextInt();
 
-            if (loanAmount > 500000) {
-                System.out.println("You Cannot get a loan more than 500000");
+            if (loanAmount > 1000000) {
+                System.out.println("You Cannot get a loan more than 1000000");
             }
 
             else if (salary >= 20000 && age >= 25){
