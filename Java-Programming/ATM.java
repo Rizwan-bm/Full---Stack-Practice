@@ -1,11 +1,15 @@
-package Com.java;
-
 import java.util.Scanner;
 
-class ATM {
+public class ATM {
+    public static void main(String[] args) {
+        ATMApplication.main(args);
+    }
+}
+
+class ATMAccount {
     private double balance;
 
-    public ATM(double initialBalance) {
+    public ATMAccount(double initialBalance) {
         this.balance = initialBalance;
     }
 
@@ -26,16 +30,17 @@ class ATM {
     }
 }
 
-class ATMWithdrawal {
+@SuppressWarnings("unused")
+class ATMApplication {
     public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
-        ATM account = new ATM(10000.00); // Starting balance
-
-        System.out.println("Current Balance: " + account.getBalance());
-        System.out.print("Enter amount to withdraw: ");
-        double amount = scanner.nextDouble();
-
-        account.withdraw(amount);
-        scanner.close();
+        try (Scanner scanner = new Scanner(System.in)) {
+            ATMAccount account = new ATMAccount(10000.00); // Starting balance
+            
+            System.out.println("Current Balance: " + account.getBalance());
+            System.out.print("Enter amount to withdraw: ");
+            double amount = scanner.nextDouble();
+            
+            account.withdraw(amount);
+        } // Starting balance
     }
 }
