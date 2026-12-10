@@ -1,3 +1,4 @@
+@SuppressWarnings("unused")
 class PaymentDemo {
     public static void main(String[] args) {
         PaymentInterfaceDemo.main(args);
