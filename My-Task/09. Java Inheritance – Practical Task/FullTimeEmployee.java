@@ -4,9 +4,10 @@ public class FullTimeEmployee extends Employee {
 
     // Calls the Employee parent's no-argument constructor
     public FullTimeEmployee(String name, int id, double monthlySalary) {
-        super();
+        super(id, name);
         this.monthlySalary = monthlySalary;
     }
+
 
     // Returns the fixed monthly salary for full-time staff
     public double calculateSalary() {
