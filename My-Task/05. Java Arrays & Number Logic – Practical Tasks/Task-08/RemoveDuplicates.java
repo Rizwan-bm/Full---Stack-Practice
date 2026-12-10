@@ -23,9 +23,7 @@ public class RemoveDuplicates {
 
         // Trim unused space so the final array has the exact unique length
         int[] uniqueArray = new int[uniqueCount];
-        for (int i = 0; i < uniqueCount; i++) {
-            uniqueArray[i] = temp[i];
-        }
+        System.arraycopy(temp, 0, uniqueArray, 0, uniqueCount);
 
         System.out.print("Array after removing duplicates: ");
         for (int i = 0; i < uniqueArray.length; i++) {
