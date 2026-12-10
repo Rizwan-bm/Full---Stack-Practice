@@ -2,7 +2,7 @@ public class poly {
 
 	public static void main(String[] args) {
 		Add ob = new Add();
-		System.out.println(ob.abc(5, 5));
+		System.out.println((char) ob.abc(5, 5));
 	}
 
 }
