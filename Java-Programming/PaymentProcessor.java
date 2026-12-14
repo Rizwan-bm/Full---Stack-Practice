@@ -10,6 +10,6 @@ class PaymentProcessor {
 
     public static void main(String[] args) {
         PaymentProcessor processor = new PaymentProcessor();
-        processor.pay(49.99);
+        processor.pay(100.0);
     }
 }
