@@ -1,7 +1,7 @@
 
 public class MobilePhonePurchase {
 
-	public static void main(String[] args) {
+	public static void main(String [] args) {
 		Smartphone phone1 = new Smartphone("Pixel 9", 799.00, 128);
 		phone1.showWarrantyPolicy(); // Calls final method from base class
 		phone1.displaySpecs();
