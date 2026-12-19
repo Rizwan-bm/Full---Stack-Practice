@@ -10,7 +10,7 @@ public class ExceptionDemo {
         }
 
         String ab = null;
-        System.out.println(ab); // Prints "null"
+        System.out.println(ab);
 
         try {
             if (ab == null) {
