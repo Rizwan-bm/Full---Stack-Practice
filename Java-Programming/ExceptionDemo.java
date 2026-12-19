@@ -13,7 +13,10 @@ public class ExceptionDemo {
         System.out.println(ab); // Prints "null"
 
         try {
-            System.out.println(ab.length()); // Triggers NullPointerException
+            if (ab == null) {
+                throw new NullPointerException("String is null");
+            }
+            System.out.println(ab.length());
         } catch (NullPointerException e) {
             System.out.println("String is null");
         }
