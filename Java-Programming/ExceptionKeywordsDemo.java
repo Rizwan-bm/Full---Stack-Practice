@@ -10,7 +10,7 @@ public class ExceptionKeywordsDemo {
     }
 
     public static void main(String[] args) {
-        int[] testAges = {22, 15};
+        int[] testAges = {21, 15};
 
         for (int age : testAges) {
            
